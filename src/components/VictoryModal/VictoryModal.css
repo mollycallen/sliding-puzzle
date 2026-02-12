@@ -1,0 +1,68 @@
+.victory-overlay {
+    position: absolute;
+    inset: 0;
+    background: var(--color-overlay);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--border-radius-lg);
+    animation: fadeIn 0.3s ease-out;
+}
+
+.victory-modal {
+    background: var(--color-victory-bg);
+    border-radius: var(--border-radius-lg);
+    padding: 2rem 2.5rem;
+    text-align: center;
+    box-shadow: 0 8px 32px var(--color-shadow);
+    animation: slideIn 0.5s ease-out;
+    margin: 1rem;
+}
+
+
+.victory-modal__title {
+    color: var(--color-celebrate);
+    font-size: 1.5em;
+    margin: 0 0 0.5rem;
+    animation: bounce 1s ease-in-out;
+    white-space: nowrap;
+}
+
+.victory-modal__subtitle {
+    color: var(--color-text-primary);
+    font-size: 1.2em;
+    margin: 0 0 1rem;
+}
+
+.victory-modal__time {
+    font-size: 1.3em;
+    color: var(--color-primary);
+    font-weight: bold;
+    margin: 0 0 1.5rem;
+}
+
+.victory-modal__time--record {
+    color: var(--color-danger);
+    font-size: 1.5em;
+    animation: pulse 2s infinite;
+}
+
+.victory-modal__btn {
+    background: var(--color-primary);
+    color: var(--color-white);
+    border: none;
+    padding: 12px 24px;
+    font-size: 1.1em;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    transition: background var(--transition-fast), transform 0.1s;
+}
+
+.victory-modal__btn:hover {
+    background: var(--color-primary-dark);
+    transform: translateY(-2px);
+}
+
+.victory-modal__btn:active {
+    transform: translateY(0);
+}

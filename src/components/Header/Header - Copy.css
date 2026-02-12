@@ -1,0 +1,27 @@
+.header {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-text-primary));
+    padding: 0.85rem 1.5rem;
+    box-shadow: 0 2px 8px var(--color-shadow);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header__brand {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+}
+
+.header__icon {
+    font-size: 1.8rem;
+    line-height: 1;
+}
+
+.header__title {
+    color: var(--color-white);
+    font-size: 1.6rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
